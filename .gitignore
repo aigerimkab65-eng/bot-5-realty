@@ -1,0 +1,42 @@
+# Секреты и локальные настройки
+.env
+.env.*
+!.env.example
+
+secrets/
+data/
+cache/
+
+# Зависимости и локальные программы
+node_modules/
+.tools/
+
+# Результаты сборки
+dist/
+build/
+out/
+.next/
+*.tsbuildinfo
+.netlify/
+
+# Журналы и системные файлы
+*.log
+.DS_Store
+
+# Файлы с паролями и ключами
+help.txt
+*.pem
+*.key
+*.p12
+*.json.key
+*service-account*.json
+*credentials*.json
+
+# Скачанные скриншоты и изображения, где могут быть личные данные
+*.png
+*.jpg
+*.jpeg
+*.webp
+screenshot*
+
+google-service-account.json
